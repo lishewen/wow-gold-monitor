@@ -1,0 +1,11 @@
+## Interface: 120001
+## Title: Gold Monitor
+## Title-zhCN: 金币监控
+## Notes: Track gold across all characters and warband bank for WoW 12.0
+## Notes-zhCN: 监控所有角色和战团银行的金币变化
+## Author: Lishewen
+## Version: 1.0.10
+## SavedVariables: GoldMonitorDB
+## X-Category: Economy
+
+GoldMonitor.lua
